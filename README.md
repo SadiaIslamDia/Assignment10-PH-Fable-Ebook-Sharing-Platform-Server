@@ -3,8 +3,8 @@
 Backend REST API for **Fable**, a digital ebook sharing and publishing platform built with Express.js, MongoDB, Mongoose, JWT authentication, Stripe Checkout, and Nodemailer.
 
 ## Live URL
-- **API Base URL:** `https://your-fable-server.vercel.app` (replace with deployed Vercel URL)
-- **Client App:** `https://your-fable-client.vercel.app`
+- **API Base URL:** https://assignment10-ph-fable-ebook-sharing.vercel.app
+- **Client App:** https://fable-ebook-sharing-platform-one.vercel.app
 
 ## Key Features
 - **Authentication & Role-Based Access Control:** Email/password registration & login with `bcryptjs` and 7-day JWTs, Google OAuth token exchange (for BetterAuth), and post-registration role selection (`user`, `writer`, `admin`).
