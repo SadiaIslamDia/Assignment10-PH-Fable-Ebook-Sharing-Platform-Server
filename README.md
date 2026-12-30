@@ -4,7 +4,7 @@ Backend REST API for **Fable**, a digital ebook sharing and publishing platform 
 
 ## Live URL
 - **API Base URL:** https://assignment10-ph-fable-ebook-sharing.vercel.app
-- **Client App:** https://fable-ebook-sharing-platform-one.vercel.app
+- **Client App:** https://assignment10-ph-fable-ebook-sharing-zeta.vercel.app
 
 ## Key Features
 - **Authentication & Role-Based Access Control:** Email/password registration & login with `bcryptjs` and 7-day JWTs, Google OAuth token exchange (for BetterAuth), and post-registration role selection (`user`, `writer`, `admin`).
